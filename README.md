@@ -8,7 +8,8 @@
 ## Структура проєкту
 
 ```text
-.
+..
+├── task1_max_flow_algo/
 │   ├── max_flow_algo.py
 │   └── README_task1_max_flow.md
 ├── task2_prefix_tree/
